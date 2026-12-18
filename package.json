@@ -15,5 +15,8 @@
   "bugs": {
     "url": "https://github.com/Goofy-Protocol/Goofy-Protocol-Core-JS/issues"
   },
-  "homepage": "https://github.com/Goofy-Protocol/Goofy-Protocol-Core-JS#readme"
+  "homepage": "https://github.com/Goofy-Protocol/Goofy-Protocol-Core-JS#readme",
+  "publishConfig": {
+    "@goofy-protocol:registry": "https://npm.pkg.github.com"
+  }
 }
