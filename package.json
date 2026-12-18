@@ -1,0 +1,19 @@
+{
+  "name": "@goofy-protocol/goofy-protocol-core-js",
+  "version": "0.1.0",
+  "description": "The Javascript Core for the Goofy Protocol",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Goofy-Protocol/Goofy-Protocol-Core-JS.git"
+  },
+  "author": "",
+  "license": "AGPL-3.0",
+  "bugs": {
+    "url": "https://github.com/Goofy-Protocol/Goofy-Protocol-Core-JS/issues"
+  },
+  "homepage": "https://github.com/Goofy-Protocol/Goofy-Protocol-Core-JS#readme"
+}
