@@ -1,6 +1,6 @@
 {
   "name": "@goofy-protocol/goofy-protocol-core-js",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "The Javascript Core for the Goofy Protocol",
   "main": "index.js",
   "scripts": {
