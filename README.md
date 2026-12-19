@@ -3,6 +3,7 @@ The Javascript Core for the Goofy Protocol, handling encryption and Identity Han
 
 **NOTE**: This is still WIP
 
+Install using `npm i goofy-protocol-core-js`
 
 **NOTE**: I used AI Tools to translate the Java Crypto Core Library to JS, mostly for a rough test if everything works and is compatible. I will probably rewrite that part soon, but currently it at least works!
 

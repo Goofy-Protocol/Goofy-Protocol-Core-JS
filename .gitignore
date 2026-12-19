@@ -48,3 +48,5 @@ next-env.d.ts
 .swc
 
 .idea
+
+package-lock.json
