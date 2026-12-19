@@ -23,7 +23,7 @@ export const AsymmCryptoType = Object.freeze({
     ]),
 
     fromValue(value) {
-        const type = Object.values(types).find(t => t.value === value);
+        const type = Object.values(types).find(t => t.name === value);
         if (type) return type;
         throw new Error(`Unknown AsymmCryptoType value: ${value}`);
     },
