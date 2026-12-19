@@ -1,6 +1,6 @@
 {
   "name": "goofy-protocol-core-js",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "description": "The Javascript Core for the Goofy Protocol",
   "main": "src/index.js",
   "type": "module",

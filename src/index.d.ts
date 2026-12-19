@@ -8,6 +8,9 @@ export class AsymmCryptoType {
     static readonly TYPES: readonly AsymmCryptoType[];
 
     static fromValue(val: string): AsymmCryptoType;
+
+    public readonly name: string;
+    public readonly value: number;
 }
 
 export class SymmCryptoType {
@@ -20,6 +23,9 @@ export class SymmCryptoType {
     static readonly TYPES: readonly SymmCryptoType[];
 
     static fromValue(val: string): SymmCryptoType;
+
+    public readonly name: string;
+    public readonly value: number;
 }
 
 // export interface AsymmPubKeyPair {

@@ -4,6 +4,9 @@ export const SymmCryptoType = Object.freeze({
     AES_GCM_256: { name: "AES_GCM_256", value: 0x0102 },
     CHACHA_20: { name: "CHACHA_20", value: 0x0200 },
 
+    DEFAULT: SymmCryptoType.AES_GCM_256,
+    TYPES: [this.AES_GCM_128, this.AES_GCM_192, this.AES_GCM_256, this.CHACHA_20],
+
     fromValue(value) {
         const keys = Object.keys(this).filter(k => k !== "fromValue");
         for (const k of keys) {

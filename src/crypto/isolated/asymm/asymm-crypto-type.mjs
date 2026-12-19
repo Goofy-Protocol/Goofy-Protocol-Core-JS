@@ -12,6 +12,9 @@ export const AsymmCryptoType = Object.freeze({
     MLKEMDSA_768_65: { name: "MLKEMDSA_768_65", value: 0x0301 },
     MLKEMDSA_1024_87: { name: "MLKEMDSA_1024_87", value: 0x0302 },
 
+    DEFAULT: AsymmCryptoType.EC_C25519,
+    TYPES: [this.RSA_2048, this.RSA_3072, this.RSA_4096, this.EC_C25519],
+
     fromValue(value) {
         const keys = Object.keys(this).filter(k => k !== "fromValue");
         for (const k of keys) {
